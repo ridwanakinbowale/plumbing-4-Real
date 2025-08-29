@@ -1,0 +1,304 @@
+ /*@import url('https://fonts.googleapis.com/css2?family=Fira+Mono:wght@400;500;700&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+ body{
+     font-family: "Lato", sans-serif;
+     font-family: "Josefin Sans", sans-serif;font-family: "Fira Mono", monospace;
+     padding: 0;
+     margin: 0;
+     font-size: var(--base-size);
+     line-height: 1.5;
+ }
+ h1,h2,h3,h4,h5,h6{
+    font-family: var(--heading);
+    text-transform: uppercase;
+    scale: 1
+ }
+ .mono{
+    font-family: var(--mono);
+ }
+ :root {
+ --black: #000501;
+ --white: #ffffff;  
+ --green: #31b28a;
+ --lightgreen:#8cdfc5;
+ --red:#ff4404; 
+ --tan:#b6b57b;
+ --base-size:1rem
+ --h5: calc(var(--h6)* var(--scale));
+ --h6: var(--base-size)
+}
+.colors {
+    display:flex;
+    gap: 20px;
+}
+.colors > * {
+    width: 50px;
+    height: 50px;
+    border: 1px solid black;
+}
+a {
+   color: var(--green); 
+}
+a:hover {
+    text-decoration: none;
+}
+img {
+    max-width: 100%;
+}
+figure {
+    padding: 0;
+    margin: 0;
+}
+.white {
+    background-color: var(--white);
+}
+.black {
+background-color: var(--black);
+}
+.tan {
+    background-color: var(--tan);
+}
+.green {
+    background-color: var(--green);
+}
+.lightgreen {
+    background-color: var(--lightgreen);
+}
+.red {
+    background-color: var(--red);
+}
+
+
+
+html{
+    box-sizing: border-box;
+}
+*,
+*::before
+*::after{
+    box-sizing: inherit;
+}*/
+ @import url('https://fonts.googleapis.com/css2?family=Fira+Mono:wght@400;500;700&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+ 
+  body{
+     font-family: "Lato", sans-serif;
+     font-family: "Josefin Sans", sans-serif;font-family: "Fira Mono", monospace;
+     padding: 0;
+     margin: 0;
+     font-size: var(--base-size);
+     line-height: 1.5;
+     background-color: rgb(31, 30, 34);
+     color: white;
+ }
+.container {
+    max-width: 1200;
+    margin: 0 auto;
+    padding: 0 1rem;
+    font-size: large;
+}
+.intro {
+    background-image: url("./20240402_100622.jpg") ;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    color: white;
+}
+h2{
+    text-transform: uppercase;
+    margin-right: 15px;
+    word-spacing: -2px;
+}
+.name {
+    font-size: large;
+}
+.section-contact{
+    background-image: url(./ridwan.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    text-align: right;
+    padding: 6rem 0;
+    color: rgb(49, 31, 31);
+    
+}
+
+p img{
+    width: 20px;
+    height: 20px;
+    vertical-align: middle;
+    margin: 0 5px 0 0 ;
+    color: rgb(20, 226, 110);
+}
+.mailto {
+    background-color: rgb(235, 70, 70);
+    color: rgb(24, 3, 3);
+    padding: 10px 15px;
+    cursor: pointer;
+    margin-right: 15px;
+    opacity: 0.7;
+    transition: 0.3s;
+    text-transform: uppercase;
+    padding-top: 15px;
+}
+button:hover{
+    background-color: white;
+}
+button:active {
+    opacity: 0.5;
+}
+.fixing {
+    color: rgb(38, 43, 40);
+    font-weight: bold;
+    margin-right: 15px;
+    font-size: 1.2rem;
+    text-align: right;
+
+}
+.whatapp  {
+    font-weight: bold;
+    margin-right: 15px;
+   padding-top: 10px ;
+}
+.call{
+    font-weight: bold;
+    margin-right: 15px;
+    padding-top: 10px;
+}
+nav ul{
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+    display: flex;
+    flex-flow: wrap;
+    gap: 2rem;
+    cursor: pointer;
+}
+nav ul:hover {
+    background-color: var(--lightgreen);
+}
+nav a{
+    text-decoration: none;
+    cursor: pointer;
+    color: white;
+}
+header h1 {
+    font-size: larger;
+    font-weight: 500;
+    margin: 0;
+     flex-basis: 100%;
+        text-align: center;
+        margin-bottom: 2rem;
+        justify-content: space-between;
+        padding: left 100%;
+}
+.list-a {
+    list-style-type: none;
+}
+h1 svg{
+    width: 30px;
+    fill: white;
+    margin: 0;
+    font-size: larger;
+    margin-top: 0.1rem;
+}
+footer svg {
+     width: 30px;
+    fill: rgb(241, 86, 86);
+    font-size: larger;
+    margin-top: 0.1rem;
+    margin-top: -28;
+    background-size: cover;
+}
+footer a:hover svg {
+    fill: rgb(224, 233, 228);
+}
+
+ header {
+    display: flex;
+    flex-flow: wrap;
+    justify-content: space-between;
+     align-items: baseline;
+ }
+   @media screen {
+    header {
+        justify-content: space-between;
+    }
+    header h1 {
+        flex-basis: auto;
+        
+    }
+    header button {
+        display: block;
+        font-size: 3rem;
+        line-height: 1;
+        border: 0;
+        background-color: transparent;
+        color: white;
+    }
+}
+    /*header button:hover {
+        color: green;
+    }
+    /*button:focus + nav,
+    button:focus-within + nav {
+       right: 0;
+       opacity: 1;
+       transition: right 0s; opacity: 0.5s;
+} /*
+    nav ul {
+       display: block;
+       text-align: justify;
+       position:relative ;
+       top: -50vh;
+       transition: top 0.5s;
+       color: green;
+       padding: 30px;
+       justify-content: space-between;
+    } 
+}
+    /*button:focus + nav ul,
+    button:focus-within + nav ul {
+        top: 0;
+        margin-top: 20px;
+    }
+
+    
+    nav ul {
+       display: block;
+       padding: auto;
+
+    }
+}
+   /* header button::after {
+        content: '\2630';
+        margin-top: 10px;
+    }
+/*nav ul::after{
+        content: '\2716';
+        color: rgb(54, 90, 54);
+        display:contents/*
+    
+    }
+    
+    
+}
+*/
+a svg {
+    
+    text-align: center;
+    margin: center;
+    
+}
+footer  {
+    background-image: url(./floor\ drain.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    text-align: center;
+    color: rgb(139, 64, 64);
+
+}
+footer p {
+    color: rgb(139, 64, 64);
+     text-transform: uppercase;
+     text-align: center;
+}
+
